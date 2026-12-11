@@ -1,0 +1,14 @@
+{
+  "all_passed": true,
+  "matched_targets": 9508,
+  "variants": 7,
+  "metric_rows": 21,
+  "ramp_periods": 116,
+  "ramp_quarters": 1642,
+  "weather_supported_n": 98,
+  "weather_supported_pct": 84.48275862068965,
+  "both_weather_models_n": 72,
+  "all_metrics_match_appendix_source": true,
+  "point_CP_bounds_reproduced": true,
+  "medians_and_nonW_bounds_unchanged": true
+}

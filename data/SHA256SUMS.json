@@ -1,0 +1,17 @@
+{
+  "data/dashboard_matched_runs.csv": "443c6c1b283eb870ce8322b37a652e9ab35d33eab1f78c8d08cc35ace7fb3120",
+  "data/weather_power_proxies.csv.gz": "536b2f6710b323faa45e43030ae39b9ac02e2664fa20ae4d1b426d1298b4b669",
+  "data/expected_ramp_periods.csv": "79d5ebffe55f83f377efcb43123b5f7b5c28263737090f88072750249da56060",
+  "data/expected_metrics.csv": "596c546eaf334aaac1db056e98b53744f245176782b49a8cee30f1ad97a12ed5",
+  "data/weather_risk_flags.csv": "33c6d2d41a3098af93247b8f67a209bfe5ba75f5aeefd403a85e2eec192dac37",
+  "data/dashboard_coverage_width_summary.csv": "3fb95ca1135dd2037cd3f4737f95da1afcf620250537c5f9b80c77b61ee3600d",
+  "data/expected_weather_support.csv": "a0ba7994592913266356dc8c335e85319d44eda622aab409a114577b67c21e4e",
+  "data/model_forecasts.csv.gz": "ce7d34df1d6bce0556fd5eecd65b90789643d7169c86bf731c31affb21e2a3cb",
+  "data/expected_elia_point_cp.csv.gz": "2286ee36f06d3da7552639cbf5fe23b5d066e8b68f5278c01e0275c933c4c108",
+  "data/regional_wind_speeds.csv.gz": "0f1ac8afed3d332b314aac25ef7eaf491b90c2f509ae3ea4fe27c25d07ca1033",
+  "data/dashboard_methodology.json": "52ba4d2c9b2746d6e82a1344e4008400c18aaad1e7c62fa0643bdf85ac054c3a",
+  "data/weather_curve_actuals.csv.gz": "e963970aea54337ad712b84827db6bd24e8a969b66dd8f255279c95244f67b1d",
+  "data/elia_reference.csv.gz": "bf8e352e99df09c9374a4f94db96902235d8df32f27ed469f54443f5c1f65eb3",
+  "data/belgium_dashboard_conformal_snapshot.csv.gz": "8ff55dd57c8458442fb1d43d909e10fce04593688a1454c3332ae0e62bd69b3b",
+  "data/available_TSO_input_audit.csv": "78338a0b4522471e1d039425283eb31926f1b743f1c50b1554987b7de73891af"
+}

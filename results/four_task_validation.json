@@ -1,0 +1,12 @@
+{
+  "all_passed": true,
+  "all_saved_CP_bounds_80_90_95_reproduced": true,
+  "calibration_runs_exact": true,
+  "all_eight_scores_match_saved_export": true,
+  "period": [
+    "2026-10-11",
+    "2026-11-29"
+  ],
+  "calibration": "per model/zone/task; latest60 complete eligible runs; minimum20; six-hour horizon buckets; whole-run label lag2h; clipped at zero",
+  "official_TSO_intervals_included": false
+}

@@ -1,0 +1,16 @@
+{
+  "period": [
+    "2026-10-11",
+    "2026-11-29"
+  ],
+  "best_tsfm_by_task": {
+    "load": "timestral_online",
+    "solar": "timestral_online",
+    "wind_offshore": "timesfm3_online",
+    "wind_onshore": "timestral_online"
+  },
+  "selection": "Lowest MAE in the preceding 50-day MAE analysis; not selected using interval scores.",
+  "native_TSO_intervals": "Not present in the dashboard snapshot; omitted.",
+  "weather_only_models": "Not present in the dashboard snapshot; omitted.",
+  "interpretation": "Descriptive comparison, not a held-out model-selection test. Models include TSO forecast as an input."
+}

@@ -1,0 +1,17 @@
+name: Reproduce frozen uncertainty results
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install '.[test]'
+      - run: pytest -q
+      - run: python scripts/reproduce.py
+      - run: python scripts/plot_extremes.py
+      - run: python scripts/plot_four_tasks.py
+        env:
+          MPLBACKEND: Agg
