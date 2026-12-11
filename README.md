@@ -1,6 +1,6 @@
 # Coreso: conformal prediction and uncertainty during wind ramps
 
-A small, offline-reproducible analysis package prepared for **Energy-Data-Science/coreso-extreme-forecast-uncertainty**. It contains two explicitly separate studies:
+An offline-reproducible analysis package in [Energy-Data-Science/coreso-extreme-forecast-uncertainty](https://github.com/Energy-Data-Science/coreso-extreme-forecast-uncertainty). It contains two explicitly separate studies:
 
 - **Four Belgian forecasting tasks**: explain the dashboard's conformal prediction code and reproduce a coverage-versus-width chart for load, solar, onshore wind and offshore wind,11October–29November2026.
 - **Belgian offshore extremes**: reproduce the late-November presentation appendix's24July–30October2026 ramp, interval and weather-consistency analysis.
@@ -52,4 +52,4 @@ The two experiments use different calibration protocols and periods. Keep them s
 
 ## Data, sources and publication
 
-See [data provenance](docs/DATA.md), [methods](docs/METHODS.md) and [appendix mapping](docs/APPENDIX.md). Frozen model outputs, regional weather inputs, Elia fields and reference scores are included; the confidential meeting deck, credentials, full foundation-model checkpoints and unrelated dashboard data are excluded. Publication destination is proposed; this folder is not evidence that a remote repository has been created. Code/data licensing and attribution should be set by the repository maintainers; this package does not assign a new license to third-party inputs.
+See [data provenance](docs/DATA.md), [methods](docs/METHODS.md) and [appendix mapping](docs/APPENDIX.md). Frozen model outputs, regional weather inputs, Elia fields and reference scores are included; the confidential meeting deck, credentials, full foundation-model checkpoints and unrelated dashboard data are excluded. The repository is private for organization review; no public disclosure is implied. Code/data licensing and attribution should be set by the repository maintainers; this package does not assign a new license to third-party inputs.
